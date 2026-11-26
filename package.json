@@ -1,0 +1,21 @@
+{
+  "name": "twingo-root",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace=packages/shared run build",
+    "build:api": "npm --workspace=apps/api run build",
+    "start:api": "npm --workspace=apps/api run start:dev",
+    "start:mobile": "npm --workspace=apps/mobile start",
+    "prisma:generate": "npm --workspace=apps/api run prisma:generate",
+    "prisma:migrate": "npm --workspace=apps/api run prisma:migrate",
+    "prisma:seed": "npm --workspace=apps/api run prisma:seed"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
